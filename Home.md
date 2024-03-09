@@ -8,13 +8,14 @@
 - **Дефект** (подсвечивается красным) – вывод пикселя/кнопки из игры ввиду неисправности, на такие пиксели/кнопки не должны назначаться задания в играх
 
 ## Доступные библиотеки
-  - [log](#) – содержит функцию _.print()_, которая печатает сообщение в консоль разработчика в браузере
-  - [inspect](#) – порт библиотеки [kikito/inspect.lua](https://github.com/kikito/inspect.lua) для человекочитаемого вывода, например _log.print(inspect(table))_
-  - [help](#) – содержит функции глубокого и неглубокого копирования таблицы
-  - [json](#) – методы кодировани/декодирования JSON
-  - [time](#) – методы получения времени в unix формате
-  - [audio](#) – методы проигрывания аудио
-  - [colors](#) – константы цветов и яркости
+  - [log](https://github.com/pixel-quest/pixel-games/wiki/Библиотеки#log) – содержит функцию _.print()_, которая печатает сообщение в консоль разработчика в браузере
+  - [inspect](https://github.com/pixel-quest/pixel-games/wiki/Библиотеки#inspect) – порт библиотеки [kikito/inspect.lua](https://github.com/kikito/inspect.lua) для человекочитаемого вывода, например _log.print(inspect(table))_
+  - [help](https://github.com/pixel-quest/pixel-games/wiki/Библиотеки#help) – содержит функции глубокого и неглубокого копирования таблицы
+  - [json](https://github.com/pixel-quest/pixel-games/wiki/Библиотеки#json) – методы кодировани/декодирования JSON
+  - [time](https://github.com/pixel-quest/pixel-games/wiki/Библиотеки#time) – методы получения времени в unix формате
+  - [audio](https://github.com/pixel-quest/pixel-games/wiki/Библиотеки#audio) – методы проигрывания аудио
+  - [colors](https://github.com/pixel-quest/pixel-games/wiki/Библиотеки#color) – константы цветов и яркости
+  - [math](https://github.com/pixel-quest/pixel-games/wiki/Библиотеки#math) – стандартные функции библиотеки math
 
 ## Базовая структура Lua скрипта
 - **Локальные переменные:**
@@ -35,3 +36,5 @@
   - [ButtonClick(click)](#) – событие клика/отпускания кнопки
   - [DefectPixel(defect)](#) – событие дефектовки/раздефектовки пикселя
   - [DefectButton(defect)](#) – событие дефектовки/радефектовки кнопки
+
+## [FAQ](https://github.com/pixel-quest/pixel-games/wiki/FAQ)
