@@ -14,7 +14,7 @@
   - [json](https://github.com/pixel-quest/pixel-games/wiki/Библиотеки#json) – методы кодировани/декодирования JSON
   - [time](https://github.com/pixel-quest/pixel-games/wiki/Библиотеки#time) – методы получения времени в unix формате
   - [audio](https://github.com/pixel-quest/pixel-games/wiki/Библиотеки#audio) – методы проигрывания аудио
-  - [colors](https://github.com/pixel-quest/pixel-games/wiki/Библиотеки#color) – константы цветов и яркости
+  - [colors](https://github.com/pixel-quest/pixel-games/wiki/Библиотеки#colors) – константы цветов и яркости
   - [math](https://github.com/pixel-quest/pixel-games/wiki/Библиотеки#math) – стандартные функции библиотеки math
 
 ## Базовая структура Lua скрипта
