@@ -7,7 +7,7 @@
 - **Нажатие** (click, подсвечивается зеленым) – событие нажатия (true) или отпускания (false) на пиксель/кнопку, превышающее заданный порог веса
 - **Дефект** (подсвечивается красным) – вывод пикселя/кнопки из игры ввиду неисправности, на такие пиксели/кнопки не должны назначаться задания в играх
 
-## Доступные библиотеки
+## Доступные [библиотеки](https://github.com/pixel-quest/pixel-games/wiki/Библиотеки)
   - [log](https://github.com/pixel-quest/pixel-games/wiki/Библиотеки#log) – содержит функцию _.print()_, которая печатает сообщение в консоль разработчика в браузере
   - [inspect](https://github.com/pixel-quest/pixel-games/wiki/Библиотеки#inspect) – порт библиотеки [kikito/inspect.lua](https://github.com/kikito/inspect.lua) для человекочитаемого вывода, например _log.print(inspect(table))_
   - [help](https://github.com/pixel-quest/pixel-games/wiki/Библиотеки#help) – содержит функции глубокого и неглубокого копирования таблицы
