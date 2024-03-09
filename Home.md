@@ -37,4 +37,4 @@
   - [DefectPixel(defect)](#) – событие дефектовки/раздефектовки пикселя
   - [DefectButton(defect)](#) – событие дефектовки/радефектовки кнопки
 
-## Часто задаваемые вопросы [FAQ](https://github.com/pixel-quest/pixel-games/wiki/FAQ)
+### Часто задаваемые вопросы [FAQ](https://github.com/pixel-quest/pixel-games/wiki/FAQ)
