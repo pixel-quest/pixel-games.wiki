@@ -17,7 +17,7 @@
   - [colors](https://github.com/pixel-quest/pixel-games/wiki/Библиотеки#colors) – константы цветов и яркости
   - [math](https://github.com/pixel-quest/pixel-games/wiki/Библиотеки#math) – стандартные функции библиотеки math
 
-## Базовая структура [Lua скрипта](https://github.com/pixel-quest/pixel-games/blob/main/template/template.lua)
+## Базовая структура [Lua скрипта](https://github.com/pixel-quest/pixel-games/blob/main/template_v1/template.lua)
 - **Локальные переменные:**
   - Таблица [GameObj](#) – заполняется из Game Json, должна обязательно содержать поля Cols x Rows для задания размера пола
   - Таблица [GameConfigObj](#) – заполняется из Config Json, настройки игры перед стартом (сложность, скорость, очки, жизни и т.д)
