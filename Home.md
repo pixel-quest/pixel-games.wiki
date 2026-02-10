@@ -14,9 +14,10 @@
   - [json](https://github.com/pixel-quest/pixel-games/wiki/Библиотеки#json) – методы кодировани/декодирования JSON
   - [time](https://github.com/pixel-quest/pixel-games/wiki/Библиотеки#time) – методы получения времени в unix формате
   - [audio](https://github.com/pixel-quest/pixel-games/wiki/Библиотеки#audio) – методы проигрывания аудио
+  - [smoke](https://github.com/pixel-quest/pixel-games/wiki/Библиотеки#smoke) – методы взаимодействия с дым-машиной
   - [colors](https://github.com/pixel-quest/pixel-games/wiki/Библиотеки#colors) – константы цветов и яркости
   - [math](https://github.com/pixel-quest/pixel-games/wiki/Библиотеки#math) – стандартные функции библиотеки math
-  - [avonlib](https://github.com/pixel-quest/pixel-games/wiki/Библиотеки#avonlib) – небольшая библиотека от нашего разработчика, см. [avonlib.lua](https://github.com/pixel-quest/pixel-games/blob/main/avonlib.lua)
+  - [avonlib](https://github.com/pixel-quest/pixel-games/wiki/Библиотеки#avonlib) – большая библиотека от нашего разработчика, см. [avonlib.lua](https://github.com/pixel-quest/pixel-games/blob/main/avonlib.lua)
 
 ## Базовая структура [Lua скрипта](https://github.com/pixel-quest/pixel-games/blob/main/template_v1/template_v1.lua)
 - **Локальные переменные:**
